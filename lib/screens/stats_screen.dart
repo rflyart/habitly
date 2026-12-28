@@ -1,6 +1,6 @@
 // Fungsi: Menampilkan ringkasan hasil dan konsistensi kebiasaan.
 // Halaman: Dibuka melalui tombol grafik pada HabitsScreen.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../core/app_colors.dart';

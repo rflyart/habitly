@@ -1,6 +1,6 @@
 // Fungsi: Menyediakan warna dan skema tema Habitly.
 // Halaman: Warna digunakan pada tema aplikasi dan formulir habit.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AppColors {
   const AppColors._();

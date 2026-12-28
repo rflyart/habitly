@@ -1,7 +1,6 @@
 // Fungsi: Menyiapkan aplikasi, tema, database, dan provider utama.
 // Halaman: Membuka HabitsScreen sebagai halaman awal.
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import 'core/app_colors.dart';

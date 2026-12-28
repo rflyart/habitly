@@ -1,6 +1,6 @@
 // Fungsi: Menyediakan ikon yang dapat dipilih untuk habit.
 // Halaman: Ikon dipilih pada HabitFormScreen dan ditampilkan di HabitTile.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract final class HabitIcons {
   static const values = <IconData>[

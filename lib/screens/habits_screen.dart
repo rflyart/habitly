@@ -1,6 +1,6 @@
 // Fungsi: Menampilkan daftar kebiasaan serta navigasi ke formulir dan statistik.
 // Halaman: Halaman utama Habitly.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../models/habit.dart';

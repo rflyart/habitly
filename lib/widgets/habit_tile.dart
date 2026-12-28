@@ -1,6 +1,6 @@
 // Fungsi: Menampilkan ringkasan habit beserta tombol aksinya.
 // Halaman: Digunakan pada daftar di HabitsScreen.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../core/habit_icons.dart';
 import '../models/habit.dart';

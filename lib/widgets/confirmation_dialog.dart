@@ -1,6 +1,6 @@
 // Fungsi: Menampilkan dialog untuk meminta konfirmasi tindakan.
 // Halaman: Digunakan saat menghapus habit dari HabitsScreen.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 Future<bool> confirmAction(
   BuildContext context, {

@@ -1,6 +1,6 @@
 // Fungsi: Mengisi data untuk membuat atau mengubah kebiasaan.
 // Halaman: Halaman formulir yang dibuka dari HabitsScreen.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../core/app_colors.dart';

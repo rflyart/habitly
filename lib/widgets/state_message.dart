@@ -1,6 +1,6 @@
 // Fungsi: Menampilkan pesan kosong, gagal, atau sedang memuat.
 // Halaman: Digunakan pada HabitsScreen.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StateMessage extends StatelessWidget {
   const StateMessage({
